@@ -66,5 +66,9 @@
   },
   "bugs": {
     "url": "https://github.com/solahidris/n8n-nodes-postall/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }
