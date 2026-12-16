@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-postall",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for PostAll: schedule posts to Facebook, Instagram, Threads, YouTube, TikTok, X, LinkedIn, Bluesky and Telegram",
   "license": "MIT",
   "homepage": "https://postall.my/docs/n8n",
