@@ -1,0 +1,70 @@
+{
+  "name": "n8n-nodes-postall",
+  "version": "0.1.0",
+  "description": "n8n nodes for PostAll: schedule posts to Facebook, Instagram, Threads, YouTube, TikTok, X, LinkedIn, Bluesky and Telegram",
+  "license": "MIT",
+  "homepage": "https://postall.my/docs/n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "postall",
+    "social media",
+    "scheduler",
+    "instagram",
+    "tiktok",
+    "facebook",
+    "youtube",
+    "threads",
+    "linkedin",
+    "bluesky",
+    "telegram",
+    "x"
+  ],
+  "author": {
+    "name": "PostAll",
+    "email": "hi@postall.my",
+    "url": "https://postall.my"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solahidris/n8n-nodes-postall.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PostAllApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PostAll/PostAll.node.js",
+      "dist/nodes/PostAll/PostAllTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.6.3",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "bugs": {
+    "url": "https://github.com/solahidris/n8n-nodes-postall/issues"
+  }
+}

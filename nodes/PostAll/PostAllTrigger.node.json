@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-postall.postAllTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://postall.my/docs/authentication" }],
+		"primaryDocumentation": [{ "url": "https://postall.my/docs/n8n" }]
+	}
+}
