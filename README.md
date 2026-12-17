@@ -6,7 +6,9 @@ The official n8n nodes for [PostAll](https://postall.my), the social media sched
 
 ## Installation
 
-In n8n, open **Settings → Community Nodes → Install** and enter `n8n-nodes-postall`. See n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/).
+PostAll is a verified community node. On **n8n Cloud**, search for **PostAll** on the canvas and add it (an admin may need to turn on **Verified Community Nodes** in the Admin Panel and restart the instance).
+
+On self-hosted n8n, open **Settings → Community Nodes → Install** and enter `n8n-nodes-postall`. See n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/).
 
 ## Credentials
 
