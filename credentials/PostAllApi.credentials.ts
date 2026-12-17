@@ -23,7 +23,7 @@ export class PostAllApi implements ICredentialType {
 			typeOptions: { password: true },
 			required: true,
 			default: '',
-			description: 'Create one in PostAll under Settings → API keys. It starts with pa_.',
+			description: 'Create one in PostAll under Settings → AI apps. It starts with pa_.',
 		},
 	];
 

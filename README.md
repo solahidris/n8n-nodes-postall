@@ -14,7 +14,7 @@ On self-hosted n8n, open **Settings → Community Nodes → Install** and enter 
 
 The nodes sign in with a PostAll API key.
 
-1. Sign in to [postall.my](https://postall.my) and open **Settings → API keys**.
+1. Sign in to [postall.my](https://postall.my) and open **Settings → AI apps**.
 2. Create a key (it starts with `pa_`) and copy it.
 3. In n8n, add a **PostAll API** credential and paste the key.
 
